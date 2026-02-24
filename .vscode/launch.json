@@ -1,0 +1,52 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "CineDex CLI: add by IMDb ID",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/CineDex.Cli/bin/Debug/net10.0/CineDex.Cli.dll",
+      "args": [
+        "add",
+        "--imdb-id",
+        "tt3921314",
+        "--tmdb-id",
+        "movie/315859"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "justMyCode": true
+    },
+    {
+      "name": "CineDex CLI: top 250 movies",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/CineDex.Cli/bin/Debug/net10.0/CineDex.Cli.dll",
+      "args": [
+        "top250"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "justMyCode": true
+    },
+    {
+      "name": "CineDex CLI: add by title/year",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/CineDex.Cli/bin/Debug/net10.0/CineDex.Cli.dll",
+      "args": [
+        "add",
+        "--title",
+        "Muhammad - The Messenger of God",
+        "--year",
+        "2015"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "justMyCode": true
+    }
+  ]
+}

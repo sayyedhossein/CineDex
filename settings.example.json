@@ -1,0 +1,9 @@
+{
+  "outputDirectory": "./movies",
+  "templatePath": "assets/templates/movie-template.md",
+  "topMoviesTemplatePath": "assets/templates/top-movies-template.md",
+  "xpathsPath": "config/scrapers/imdb-xpaths.json",
+  "imdbAcceptLanguage": "en-US,en;q=0.9",
+  "imdbUserAgent": "",
+  "imdbCookieHeader": ""
+}

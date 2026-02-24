@@ -1,0 +1,15 @@
+{
+  "Title": "//h1",
+  "AlsoKnownAs": "//li[@data-testid='title-details-akas']//div[contains(@class,'ipc-metadata-list-item__content-container')]",
+  "Directors": "//li[.//span[normalize-space()='Director' or normalize-space()='Directors']]//a[contains(@href,'/name/nm')]",
+  "Year": "(//a[contains(@href,'/releaseinfo')])[1]",
+  "Genres": "//div[@data-testid='subgenres' or @data-testid='genres' or @data-testid='interests']//a | //li[@data-testid='storyline-genres']//a",
+  "GenresExtra": "//a[contains(@href,'/search/title/') and contains(@href,'genres=')]",
+  "GenreInterests": "//div[@data-testid='interests']//*[contains(concat(' ', normalize-space(@class), ' '), ' ipc-chip__text ')]",
+  "GenreKeywords": "//li[@data-testid='storyline-plot-keywords']//a[contains(@href,'/search/keyword/')]",
+  "Writers": "//li[.//span[normalize-space()='Writer' or normalize-space()='Writers']]//a[contains(@href,'/name/nm')]",
+  "Cast": "//a[contains(@data-testid,'title-cast-item__actor')]",
+  "ImdbRate": "(//div[@data-testid='hero-rating-bar__aggregate-rating__score']//span)[1]",
+  "Plot": "//*[@data-testid='plot' or @data-testid='plot-xl' or @data-testid='plot-l']//span",
+  "CountriesOfOrigin": "//li[@data-testid='title-details-origin']//a"
+}

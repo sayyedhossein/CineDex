@@ -1,0 +1,13 @@
+# بسم الله الرحمن الرحیم
+
+# Normalize text files in git
+* text=auto eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.dll binary
+*.exe binary

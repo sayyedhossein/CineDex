@@ -1,0 +1,62 @@
+# بسم الله الرحمن الرحیم
+
+# CineDex .gitignore
+
+# Build outputs
+**/bin/
+**/obj/
+**/out/
+**/publish/
+artifacts/
+
+# IDE/editor
+.vs/
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Test and coverage
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+
+# Logs and diagnostics
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local env/config
+.env
+.env.*
+settings.json
+settings.local.json
+settings.*.local.json
+assets/templates/movie-template.md
+assets/templates/top-movies-template.md
+
+# Runtime output created by the app
+Collection/
+IMDB Top 250 Movies.md
+movies/
+
+# Temporary files
+*.tmp
+*.temp
+*~

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CineDex.Application/CineDex.Application.csproj" />
+    <Project Path="src/CineDex.Cli/CineDex.Cli.csproj" />
+    <Project Path="src/CineDex.Core/CineDex.Core.csproj" />
+    <Project Path="src/CineDex.Infrastructure/CineDex.Infrastructure.csproj" />
+  </Folder>
+</Solution>
